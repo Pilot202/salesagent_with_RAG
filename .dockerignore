@@ -1,0 +1,14 @@
+.git/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+leads.csv
+mlflow.db
+mlruns/
+mlartifacts/
+*.log
