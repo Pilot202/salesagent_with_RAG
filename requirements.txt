@@ -1,0 +1,9 @@
+ollama>=0.6
+numpy
+fastapi>=0.110
+groq
+httpx
+python-dotenv
+requests
+streamlit>=1.28
+uvicorn
